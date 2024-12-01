@@ -8,10 +8,10 @@ Some project work was performed in a Google Code project https://code.google.com
 
 Dec 2006 Google Code created http://web.archive.org/web/20090205193729/http://code.google.com/p/todotxt
 
-> Project owners:
->   	grahamdaviez, ginatrapani
-> Project members:
-> 	kaschut800, shane.koster, mstiber, david.kanter, dara.stuff, gravies, algrsw, webs.dev, schliden, seth.hein
+    Project owners:
+      	grahamdaviez, ginatrapani
+    Project members:
+    	kaschut800, shane.koster, mstiber, david.kanter, dara.stuff, gravies, algrsw, webs.dev, schliden, seth.hein
 
 todotxt.org came into being TODO
 
