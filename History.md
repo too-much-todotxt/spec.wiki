@@ -17,7 +17,9 @@ todotxt.org came into being TODO
 
 The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli
 
-todo.txt-cli contained a wiki, the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however the history of the specification is not immediately visible due to deletions and editing.
+todo.txt-cli contained a wiki, the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however, the history of the specification is not immediately visible due to deletions and editing. This information/history is missing from the repo https://github.com/todotxt/todo.txt which starts about 7 years after the wiki specification was published (and 11 years after the initial lifehacker.com and todotxt.com published documents/articles).
+
+Also see https://github.com/too-much-todotxt/spec/issues/7
 
 ## Authors / Contributors
 
