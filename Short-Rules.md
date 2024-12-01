@@ -14,3 +14,4 @@ Work-in-progress
 
 File encoding is not defined, MOST tools use and expect utf-8.
 
+Also see [EBNF formal gramar](https://github.com/too-much-todotxt/spec/issues/24)
