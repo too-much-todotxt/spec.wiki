@@ -43,10 +43,11 @@ This project, https://github.com/too-much-todotxt/spec is an import of that hist
 
 It is similar to https://github.com/todotxt/todo.txt/, with the following differences:
 
-  * Missing post 2016 changes, see https://github.com/too-much-todotxt/spec/issues/2
+  * Missing post-2016 changes, see https://github.com/too-much-todotxt/spec/issues/2
   * Newlines in paragraphs for easier diffing (and reading as plain text)
   * Pure 7-bit us-ascii
-  * Full history, under source code control 
+  * Full history, under source code control
+  * Resolved [completed / done ambiguity and confusion](https://github.com/too-much-todotxt/spec/issues/5)
 
 How this repo was populated:
 
