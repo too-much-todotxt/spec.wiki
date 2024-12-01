@@ -1,14 +1,15 @@
 Work-in-progress
 
-1. A single line in your todo.txt text file represents a single task.
+1. A single line in your todo.txt text file represents a single task. It can be as long as you want
 2. All elements are case sensitive
       * Priorities are UPPERCASE, for example, `(A)`
       * Completed tasks are LOWERCASE, for example, `x`
-3. TODO; Project and Context
-4. TODO; date - create
-6. TODO; completion indicator
-7. TODO; date - completion - [completed / done ambiguity and confusion](https://github.com/too-much-todotxt/spec/issues/15)
-8. TODO; `key:value`
+3. A completed task starts with a lowercase x character `x`, followed by a space.
+4. If priority exists, it appears after completion marker and before anything else
+5. A task's creation date may optionally appear directly after priority and a space.
+6. [The date of completion **may** appear directly after the `x`, separated by a space.](https://github.com/too-much-todotxt/spec/issues/15)
+7. Contexts and Projects may appear anywhere in the line *after* priority/prepended date.
+8. define additional metadata with key / value pairs separated by a single colon.  Both `key` and `value` must consist of non-whitespace characters, which are not colons. Only one colon separates the `key` and `value`.
 9. TODO; key/value conventions; for example `due`, `pri`, etc. See [List of "Special tag / Additional Definitions"](https://github.com/todotxt/todo.txt/issues/8)
 
 
