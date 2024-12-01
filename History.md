@@ -2,7 +2,7 @@
 
 The todo.txt specification was first documented/published circa 2006 on lifehacker.com (note screenshots missing, use archive.org http://web.archive.org/web/20090124143441/http://lifehacker.com/software/top/geek-to-live--list-your-life-in-txt-166299.php) (later todotxt.com, also missing see http://web.archive.org/web/20090126130822/http://todotxt.com/) by [Gina Trapani](https://github.com/ginatrapani).
 
-Discussion and refinement occurred in Yahoo Groups, but data is missing. archive.org have some meta data? https://todotxt.yahoogroups.narkive.com/ appears to have (some?) messages but not files.
+Discussion and refinement occurred in Yahoo Groups, but data is missing. archive.org have some meta data? https://todotxt.yahoogroups.narkive.com/ appears to have (some?) messages but not files. http://web.archive.org/web/20090115193247/http://tech.groups.yahoo.com/group/todotxt/messages
 
 Some project work was performed in a Google Code project https://code.google.com/archive/p/todotxt/, no longer available. Archive.org snapshot:
 
