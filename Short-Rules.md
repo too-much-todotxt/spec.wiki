@@ -12,6 +12,5 @@ Work-in-progress
 8. define additional metadata with key / value pairs separated by a single colon.  Both `key` and `value` must consist of non-whitespace characters, which are not colons. Only one colon separates the `key` and `value`.
       * TODO; There are some key/value conventions; for example `due`, `pri`, etc. See [List of "Special tag / Additional Definitions"](https://github.com/todotxt/todo.txt/issues/8)
 
-
-
+File encoding is not defined, MOST tools use and expect utf-8.
 
