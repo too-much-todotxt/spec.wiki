@@ -13,7 +13,7 @@ Dec 2006 Google Code created http://web.archive.org/web/20090205193729/http://co
     Project members:
     	kaschut800, shane.koster, mstiber, david.kanter, dara.stuff, gravies, algrsw, webs.dev, schliden, seth.hein
 
-todotxt.org came into being TODO
+todotxt.org came into being 2017 around the same time the GitHub organization was created. See https://todotxt.yahoogroups.narkive.com/WZgtlm26/community-and-the-future-of-todo-txt#post1 which was when the .com site started to redirect.
 
 The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli
 
