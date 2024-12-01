@@ -1,4 +1,4 @@
-History of todo.txt
+## History of todo.txt
 
 The todo.txt specification was first documented/published circa 2006 on lifehacker.com (note screenshots missing, use archive.org http://web.archive.org/web/20090124143441/http://lifehacker.com/software/top/geek-to-live--list-your-life-in-txt-166299.php) (later todotxt.com, also missing see http://web.archive.org/web/20090126130822/http://todotxt.com/) by [Gina Trapani](https://github.com/ginatrapani).
 
@@ -11,6 +11,24 @@ todotxt.org came into being TODO
 The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli
 
 todo.txt-cli contained a wiki, the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however the history of the specification is not immediately visible due to deletions and editing.
+
+## Authors / Contributors
+
+Original changes to https://github.com/ginatrapani/todo.txt-cli/wiki (The-Todo.txt-Format.textile/The-Todo.txt-Format.md)
+
+  * https://github.com/ginatrapani - Initial author/designer
+  * https://github.com/Potherca - https://github.com/too-much-todotxt/spec/commit/4494f2dcc046fcd16e746bf1638753626f06514a - merging spec changes from discussions in Yahoo Groups  * https://github.com/MartinSGill - https://github.com/too-much-todotxt/spec/commit/3c0d6f0c0ccd8aea80688bd5b627ce76a3cecfeb - fix mistakes, clarifications
+  * https://github.com/DavidMetcalfe - https://github.com/too-much-todotxt/spec/commit/ceedaf303cfe603218a77114a9480c85def9e19c  - fix mistakes, clarifications
+  * https://github.com/snydergd - https://github.com/too-much-todotxt/spec/commit/0cc3e91406dc084b5a3afccb06b8a7898fd441b0 - added SVG visual summary
+
+Whilst there have been other changes, I believe those are all grammatical (or mistakes). If I missed anyone, please post a comment.
+
+Changes to spec at https://github.com/todotxt/todo.txt
+
+  * https://github.com/karbassi - setup https://github.com/todotxt organization, specification repo and wording changes/clarifications.
+  * https://github.com/nelsonblaha - start of color changes to SVG
+
+## This Repo History
 
 This project, https://github.com/too-much-todotxt/spec is an import of that history limited to the spec as well as importing in the diagram that was linked in the later versions of the spec from George Snyder's https://github.com/snydergd/snydergd.github.io repo.
 
