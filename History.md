@@ -4,7 +4,14 @@ The todo.txt specification was first documented/published circa 2006 on lifehack
 
 Discussion and refinement occurred in Yahoo Groups, but all data is missing.
 
-Some project work was performed in a Google Code project https://code.google.com/archive/p/todotxt/, no longer available
+Some project work was performed in a Google Code project https://code.google.com/archive/p/todotxt/, no longer available. Archive.org snapshot:
+
+Dec 2006 Google Code created http://web.archive.org/web/20090205193729/http://code.google.com/p/todotxt
+
+> Project owners:
+>   	grahamdaviez, ginatrapani
+> Project members:
+> 	kaschut800, shane.koster, mstiber, david.kanter, dara.stuff, gravies, algrsw, webs.dev, schliden, seth.hein
 
 todotxt.org came into being TODO
 
