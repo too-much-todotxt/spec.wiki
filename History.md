@@ -17,7 +17,7 @@ todotxt.org came into being TODO
 
 The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli
 
-todo.txt-cli contained a wiki, the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however, the history of the specification is not immediately visible due to deletions and editing. This information/history is missing from the repo https://github.com/todotxt/todo.txt which starts about 7 years after the wiki specification was published (and 11 years after the initial lifehacker.com and todotxt.com published documents/articles).
+todo.txt-cli contained a [wiki](https://web.archive.org/web/20170402213728/https://github.com/ginatrapani/todo.txt-cli/wiki/The-Todo.txt-Format), the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however, the history of the specification is not immediately visible due to deletions and editing. This information/history is missing from the repo https://github.com/todotxt/todo.txt which starts about 7 years after the wiki specification was published (and 11 years after the initial lifehacker.com and todotxt.com published documents/articles).
 
 Also see https://github.com/too-much-todotxt/spec/issues/7
 
@@ -40,6 +40,15 @@ Changes to spec at https://github.com/todotxt/todo.txt
 ## This Repo History
 
 This project, https://github.com/too-much-todotxt/spec is an import of that history limited to the spec as well as importing in the diagram that was linked in the later versions of the spec from George Snyder's https://github.com/snydergd/snydergd.github.io repo.
+
+It is similar to https://github.com/todotxt/todo.txt/ differences:
+
+  * Missing post 2016 changes, see https://github.com/too-much-todotxt/spec/issues/2
+  * Newlines in paragraphs for easier diffing (and reading as plain text)
+  * Pure 7-bit us-ascii
+  * Full history, under source code control 
+
+How this repo was populated:
 
     git checkout https://github.com/todotxt/todo.txt-cli.wiki.git
     cd todo.txt-cli.wiki
