@@ -41,7 +41,7 @@ Changes to spec at https://github.com/todotxt/todo.txt
 
 This project, https://github.com/too-much-todotxt/spec is an import of that history limited to the spec as well as importing in the diagram that was linked in the later versions of the spec from George Snyder's https://github.com/snydergd/snydergd.github.io repo.
 
-It is similar to https://github.com/todotxt/todo.txt/ differences:
+It is similar to https://github.com/todotxt/todo.txt/, with differences:
 
   * Missing post 2016 changes, see https://github.com/too-much-todotxt/spec/issues/2
   * Newlines in paragraphs for easier diffing (and reading as plain text)
