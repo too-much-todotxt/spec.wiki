@@ -81,4 +81,7 @@ How this repo was populated:
     cd spec_md
     git pull --allow-unrelated-histories ..\todo_images
 
-Then the textile file was automatically converted with Pandoc, and then some manual clean-up applied.
+Then the textile file was automatically converted with Pandoc, and then some manual clean-up applied. See https://github.com/too-much-todotxt/spec/commit/40009aab22dc5c38f7cb4fe378110df2ac8d6c40
+
+    pandoc --from=textile --to=gfm The-Todo.txt-Format.textile -o The-Todo.txt-Format.md
+
