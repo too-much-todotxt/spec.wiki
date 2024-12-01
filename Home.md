@@ -1,1 +1,1 @@
-Welcome to the spec wiki!
+See https://github.com/too-much-todotxt/spec/wiki/History
