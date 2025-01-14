@@ -15,7 +15,7 @@ Dec 2006 Google Code created http://web.archive.org/web/20090205193729/http://co
 
 todotxt.org came into being 2017 around the same time the GitHub organization was created. See https://todotxt.yahoogroups.narkive.com/WZgtlm26/community-and-the-future-of-todo-txt#post1 which was when the .com site started to redirect.
 
-The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli
+The todo.sh (bash?) shell script was eventually moved to GitHub, the original project https://github.com/ginatrapani/todo.txt-cli has been deleted and now auto redirects to https://github.com/todotxt/todo.txt-cli, the repo goes back as far as version 2.1 of the cli tool (https://github.com/todotxt/todo.txt-cli/issues/441).
 
 todo.txt-cli contained a [wiki](https://web.archive.org/web/20170402213728/https://github.com/ginatrapani/todo.txt-cli/wiki/The-Todo.txt-Format), the oldest version of a formal specification I could find. This now lives in https://github.com/todotxt/todo.txt-cli/wiki - however, the history of the specification is not immediately visible due to deletions and editing. This information/history is missing from the repo https://github.com/todotxt/todo.txt which starts about 7 years after the wiki specification was published (and 11 years after the initial lifehacker.com and todotxt.com published documents/articles).
 
