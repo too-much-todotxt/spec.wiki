@@ -2,13 +2,14 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
 
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
-https://github.com/tomtom/ttodo_vim
+https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
       * https://github.com/freitass/todo.txt-vim
           * Fork https://gitlab.com/dbeniamine/todo.txt-vim with project sorting
           * https://github.com/dbeniamine/todo.txt-vim
       * https://github.com/sideshowcoder/vimtodotxt
       * http://johngodlee.xyz/posts/2022-06-20-todo/
   * [Markor](https://github.com/gsantner/markor) under android
+  * [gedit](https://github.com/edusantana/todo-txt-gedit-highlight)
   * [Kate](https://github.com/fpersson/kate-todo)
   * [bat](https://github.com/sharkdp/bat)
   * [Sublime Text](https://github.com/dertuxmalwieder/SublimeTodoTxt)
