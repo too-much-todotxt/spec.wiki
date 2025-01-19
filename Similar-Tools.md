@@ -1,1 +1,6 @@
 https://github.com/too-much-todotxt/spec/issues/14
+
+  * OrgMode for emacs and compatible (non-emacs) tools
+  * TaskPaper is also text based, and supports nested items
+  * Xit
+  * GitHub Flavored Markdown (gfm)
