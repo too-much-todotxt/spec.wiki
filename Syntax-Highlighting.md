@@ -1,7 +1,9 @@
-Tools with built in todo.txt syntax Highlighting (and potentially auto formatting/completion).
+Tools with built in todo.txt syntax highlighting (and potentially auto formatting/completion).
 
   * [Markor](https://github.com/gsantner/markor) under android
   * [bat](https://github.com/sharkdp/bat)
+  * [TextMate Bundle](https://github.com/sideshowcoder/tmTodoTXT)
+  * [Atom](https://github.com/todotxt/language-todotxt)
 
 Add-ons and plugins
 
