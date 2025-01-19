@@ -2,6 +2,7 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
 
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
+https://github.com/tomtom/ttodo_vim
       * https://github.com/freitass/todo.txt-vim
           * Fork https://gitlab.com/dbeniamine/todo.txt-vim with project sorting
           * https://github.com/dbeniamine/todo.txt-vim
