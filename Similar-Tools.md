@@ -3,5 +3,7 @@
 
   * OrgMode for emacs and compatible (non-emacs) tools
   * TaskPaper is also text based, and supports nested items
-  * Xit
+  * [Xit](https://xit.jotaen.net/)
+      * Cross between gfm and OrgMode
+      * https://github.com/jotaen/xit/blob/main/Specification.md
   * GitHub Flavored Markdown (gfm)
