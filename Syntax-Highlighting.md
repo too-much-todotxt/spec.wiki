@@ -3,6 +3,7 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
   * [Markor](https://github.com/gsantner/markor) under android
+  * [Kate](https://github.com/fpersson/kate-todo)
   * [bat](https://github.com/sharkdp/bat)
   * [Sublime Text](https://github.com/dertuxmalwieder/SublimeTodoTxt)
   * [Visual Code](https://github.com/robarnolddev/todo-txt)
