@@ -5,6 +5,7 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
       * https://github.com/freitass/todo.txt-vim
           * Fork https://gitlab.com/dbeniamine/todo.txt-vim with project sorting
       * https://github.com/sideshowcoder/vimtodotxt
+      * http://johngodlee.xyz/posts/2022-06-20-todo/
   * [Markor](https://github.com/gsantner/markor) under android
   * [Kate](https://github.com/fpersson/kate-todo)
   * [bat](https://github.com/sharkdp/bat)
