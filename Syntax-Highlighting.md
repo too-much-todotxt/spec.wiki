@@ -7,6 +7,7 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
   * [Sublime Text](https://github.com/dertuxmalwieder/SublimeTodoTxt)
   * [Visual Code](https://github.com/robarnolddev/todo-txt)
       * https://github.com/dunstontc/vscode-todotxt
+      * https://github.com/davraamides/todotxt-mode **NOTE** non-conforming extended syntax rules implemention. For example, supports leading spaces for prior and done (presumably for nested tasks)
   * [Nova](https://github.com/coderchrismills/NovaExtensions/tree/main/Todo-txt/todo.txt.novaextension)
   * [TextMate Bundle](https://github.com/sideshowcoder/tmTodoTXT)
   * [Atom](https://github.com/todotxt/language-todotxt)
