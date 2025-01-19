@@ -2,6 +2,7 @@ Tools with built in todo.txt syntax highlighting (and potentially auto formattin
 
   * [Markor](https://github.com/gsantner/markor) under android
   * [bat](https://github.com/sharkdp/bat)
+  * [Sublime Text](https://github.com/dertuxmalwieder/SublimeTodoTxt)
   * [Visual Code](https://github.com/robarnolddev/todo-txt)
       * https://github.com/dunstontc/vscode-todotxt
   * [Nova](https://github.com/coderchrismills/NovaExtensions/tree/main/Todo-txt/todo.txt.novaextension)
