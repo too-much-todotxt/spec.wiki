@@ -1,7 +1,7 @@
 Tools with built in todo.txt syntax Highlighting (and potentially auto formatting/completion).
 
-  * Bat
-  * markor
+  * [Markor](https://github.com/gsantner/markor) under android
+  * [bat](https://github.com/sharkdp/bat)
 
 Add-ons and plugins
 
