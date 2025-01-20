@@ -10,6 +10,7 @@ https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
       * http://johngodlee.xyz/posts/2022-06-20-todo/
   * [Markor](https://github.com/gsantner/markor) under android
       * Colors https://github.com/gsantner/markor/blob/master/app/src/main/java/net/gsantner/markor/format/todotxt/TodoTxtBasicSyntaxHighlighter.java#L13
+
             COLOR_CATEGORY = 0xef6C00;  # #ef6C00 https://www.color-hex.com/color/ef6C00  orange - https://convertingcolors.com/hex-color-EF2929.html
             COLOR_CONTEXT =  0x88b04b;  # #88b04b https://www.color-hex.com/color/88b04b  green
 
