@@ -4,6 +4,7 @@ Tools with built-in (and plugin/extension) todo.txt syntax highlighting (and pot
 
 ```todo
 -*- coding: utf-8 -*-
+Ensure https://github.com/too-much-todotxt/spec/wiki/Syntax-Highlighting#sample-todotxt-file is up-to-date
 (A) Call Mom @Phone +Family
 (A) 2025-06-09 Call Dad @Phone +Family
 x 2025-06-09 2025-06-09 Call Sister @Phone +Family pri:A
