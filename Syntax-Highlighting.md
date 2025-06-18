@@ -1,4 +1,4 @@
-Tools with built-in todo.txt syntax highlighting (and potentially auto-formatting/completion).
+Tools with built-in (and plugin/extension) todo.txt syntax highlighting (and potentially auto-formatting/completion).
 
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
