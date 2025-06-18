@@ -1,5 +1,44 @@
 Tools with built-in (and plugin/extension) todo.txt syntax highlighting (and potentially auto-formatting/completion).
 
+## Sample todo.txt file
+
+```todo
+-*- coding: utf-8 -*-
+(A) Call Mom @Phone +Family
+(A) 2025-06-09 Call Dad @Phone +Family
+x 2025-06-09 2025-06-09 Call Sister @Phone +Family pri:A
+(A) Schedule annual checkup +Health
+x 2025-06-09 2025-06-09 Outline chapter 4 +Novel @Computer pri:B
+(B) Outline chapter 5 +Novel @Computer
+(B) 2025-06-09 Outline chapter 6 +Novel @Computer
+(C) Add cover sheets @Office +TPSReports
+Plan backyard herb garden @Home
+Pick up milk @GroceryStore
+Research self-publishing services +Novel @Computer
+(D) d priority
+(E) e priority
+(F) f priority
+(G) g priority
+(Z) z priority
+Check status of order number 123456-12-11-121 do not match date
+Check status of order number 123456-12-11-33 do not match date
+(D not match priority) test
+write down friends birthday of 1901-02-03
+(E) key:value immediately after a priority
+buy new USB hardrive p:1
+write up report p:5
+p:3 something else to do
+blocks:p1 put money in bank key:value
+2025-01-12 note backup due:2025-01-31 hide:1 rec:1b rec2:+2w p:2 blocks:p5
+Unicode key values emjoi:😜 smile:😀
+Check notification at https://someserver.com @Office
+Email someone@somecompany.com about that thing @Office @Computer
+x 2025-01-12 2025-01-12 calendar backup
+x Download Todo.txt mobile app @Phone
+x Get Tetanus shot +Health
+x Buy malaria tablets +ExoticVacation
+```
+
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
 https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
