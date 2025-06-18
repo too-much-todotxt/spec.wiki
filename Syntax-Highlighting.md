@@ -39,7 +39,8 @@ https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
 
 Add-ons and plugins
 
-  * https://github.com/orbitalquark/scintillua/issues/134
+  * scintillua as used by scintillua plugin to Scite and [vis editor](https://sr.ht/~martanne/vis/),
+      * https://github.com/orbitalquark/scintillua/issues/134
 
 Also see:
 
