@@ -42,6 +42,8 @@ x Get Tetanus shot +Health
 x Buy malaria tablets +ExoticVacation
 ```
 
+## vim
+
   * Vim
       * https://github.com/Calder-Ty/todotext.vim
 https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
