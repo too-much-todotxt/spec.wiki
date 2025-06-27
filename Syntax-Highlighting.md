@@ -2,7 +2,7 @@ Tools with built-in (and plugin/extension) todo.txt syntax highlighting (and pot
 
 ## Sample todo.txt file
 
-TODO update https://github.com/too-much-todotxt/spec/blob/main/todo_example.txt
+Contents of https://github.com/too-much-todotxt/spec/blob/main/todo_example.txt
 
 ```todo
 -*- coding: utf-8 -*-
