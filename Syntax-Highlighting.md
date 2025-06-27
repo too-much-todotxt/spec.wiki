@@ -52,6 +52,9 @@ https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
           * https://github.com/dbeniamine/todo.txt-vim
       * https://github.com/sideshowcoder/vimtodotxt
       * http://johngodlee.xyz/posts/2022-06-20-todo/
+
+## Markor
+
   * [Markor](https://github.com/gsantner/markor) under android
       * Colors https://github.com/gsantner/markor/blob/master/app/src/main/java/net/gsantner/markor/format/todotxt/TodoTxtBasicSyntaxHighlighter.java#L13
 
@@ -70,6 +73,15 @@ https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
             COLOR_DATE_LIGHT = 0xcc6d6d6d;  # #6d6d6d https://www.color-hex.com/color/6d6d6d  gray/grey
             COLOR_DATE_DARK =  COLOR_DONE_DARK;
 
+## scintillua / SciTE
+
+  * [scintillua](https://github.com/orbitalquark/scintillua) as used by scintillua plugin to SciTE and [vis editor](https://sr.ht/~martanne/vis/),
+      * https://github.com/orbitalquark/scintillua/issues/134
+
+## Misc
+
+Include add-ons and plugins
+
   * [gedit](https://github.com/edusantana/todo-txt-gedit-highlight)
   * [Kate](https://github.com/fpersson/kate-todo)
   * [bat](https://github.com/sharkdp/bat)
@@ -81,10 +93,7 @@ https://github.com/tomtom/ttodo_vim NOTE links to other vim scripts/plugins
   * [TextMate Bundle](https://github.com/sideshowcoder/tmTodoTXT)
   * [Atom](https://github.com/todotxt/language-todotxt)
 
-Add-ons and plugins
 
-  * [scintillua](https://github.com/orbitalquark/scintillua) as used by scintillua plugin to Scite and [vis editor](https://sr.ht/~martanne/vis/),
-      * https://github.com/orbitalquark/scintillua/issues/134
 
 Also see:
 
